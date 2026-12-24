@@ -1,0 +1,91 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfce-panel-plugins.xfce4-generic-slider package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+# Translators:
+# Richard Neville, 2026
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: xfce-panel-plugins.xfce4-generic-slider\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2024-05-07 12:59+0200\n"
+"PO-Revision-Date: 2023-05-06 10:09+0000\n"
+"Last-Translator: Richard Neville, 2026\n"
+"Language-Team: Latin (https://app.transifex.com/xfce/teams/16840/la/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: la\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: panel-plugin/generic-slider.desktop.in:5 panel-plugin/generic-slider.c:462
+msgid "Generic Slider"
+msgstr "Regulātor generālis"
+
+#: panel-plugin/generic-slider.desktop.in:6
+msgid "Passes a value to a command"
+msgstr "Valōrem iussō dat"
+
+#: panel-plugin/generic-slider.c:14
+msgid "Slider"
+msgstr "Regulātor"
+
+#: panel-plugin/generic-slider.c:15
+msgid "Label"
+msgstr "Titulus"
+
+#: panel-plugin/generic-slider.c:16
+msgid "Both"
+msgstr "Uterque"
+
+#: panel-plugin/generic-slider.c:462
+msgid "Close"
+msgstr "Claude"
+
+#: panel-plugin/generic-slider.c:470
+msgid "Adjust this command:"
+msgstr "Iussum ad valōrem mūtandum:"
+
+#: panel-plugin/generic-slider.c:471
+msgid "Denominator for adjusting:"
+msgstr "Dēnōminātor prō mūtātiōne:"
+
+#: panel-plugin/generic-slider.c:472
+msgid "Synchronize with this command:"
+msgstr "Iussum ad valōrem synchronizandum:"
+
+#: panel-plugin/generic-slider.c:473
+msgid "Denominator for synchronizing:"
+msgstr "Dēnōminātor prō synchronizātiōne:"
+
+#: panel-plugin/generic-slider.c:474
+msgid "Label for slider:"
+msgstr "Titulus regulātōris:"
+
+#: panel-plugin/generic-slider.c:475
+msgid "Denominator for label:"
+msgstr "Dēnōminātor prō titulō:"
+
+#: panel-plugin/generic-slider.c:485 panel-plugin/generic-slider.c:486
+#: panel-plugin/generic-slider.c:487
+msgid ""
+"%v for value between 0 and the denominator, %d for the change since last "
+"update"
+msgstr ""
+"%v prō valōre inter 0 et dēnōminātōrem, %d prō mūtātiōne ab ultimā "
+"renovātiōne"
+
+#: panel-plugin/generic-slider.c:538
+msgid "Use default color"
+msgstr "Adhibe colōrem praedēsignātum"
+
+#: panel-plugin/generic-slider.c:551
+msgid "Show:"
+msgstr "Ostende:"
+
+#: panel-plugin/generic-slider.c:552
+msgid "Color:"
+msgstr "Color:"
